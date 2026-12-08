@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html>
 <head>
@@ -7,19 +6,10 @@
 <body>
 
   <h2>একটি নম্বর লিখুন</h2>
-  <form>
-    <input type="number" placeholder="নম্বর লিখুন">
+  <form onsubmit="event.preventDefault(); alert('কাজ হয়েছে!');">
+    <input type="number" placeholder="নম্বর লিখুন" required>
     <button type="submit">সাবমিট</button>
   </form>
 
 </body>
 </html>
-apt update -y
-apt upgrade -y
-apt install git -y
-apt install python -y
-git clone https://github.com/Ehmunna/EH-BOMBER.git
-cd EH-BOMBER
-chmod +x *
-pip install -r bomb.txt
-python EH-BOMBER.py
